@@ -9,6 +9,7 @@ import lombok.experimental.FieldDefaults;
 @Builder
 @FieldDefaults(level = AccessLevel.PRIVATE)
 public class StudentRequestDto {
+  @Size(min = 3,max = 16)
   String name;
   String surname;
   Integer age;
